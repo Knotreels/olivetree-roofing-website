@@ -3,10 +3,14 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Phone, MapPin, Shield, Clock, Star, CheckCircle, Home as HomeIcon, Building2 } from "lucide-react";
 import Link from "next/link";
+import Head from 'next/head';
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-white">
+      <Head>
+  <title>OliveTree Roofing</title>
+</Head>
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm z-50 border-b">
         <div className="container mx-auto px-4 py-4 flex justify-between items-center">
